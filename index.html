@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrewNest Café — Bayugan City</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">
+      <!-- SVG Logo -->
+      <svg class="logo-icon" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="21" cy="21" r="21" fill="#A0522D"/>
+        <ellipse cx="21" cy="26" rx="11" ry="8" fill="#2C1A0E"/>
+        <ellipse cx="21" cy="24" rx="11" ry="8" fill="#E87722"/>
+        <ellipse cx="21" cy="23" rx="8" ry="5" fill="#2C1A0E"/>
+        <ellipse cx="21" cy="22.5" rx="8" ry="5" fill="#6B3A1F" opacity="0.7"/>
+        <path d="M18 14 Q21 9 24 14" stroke="#E87722" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M15 12 Q17 8 19 12" stroke="#D2691E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <path d="M23 12 Q25 8 27 12" stroke="#D2691E" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div>
+        <div class="nav-brand">
+          BrewNest
+          <span>Café &amp; Roastery</span>
+        </div>
+      </div>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Menu</a></li>
+      <li><a href="#products">Shop</a></li>
+      <li><a href="#contact" class="nav-cta">Order Now</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section id="home">
+    <!-- Decorative floating blobs -->
+    <div class="bean"></div>
+    <div class="bean"></div>
+    <div class="bean"></div>
+    <div class="bean"></div>
+
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="hero-eyebrow">☕ Bayugan City, Agusan del Sur</div>
+        <h1 class="hero-title">
+          Where Every Sip Tells a
+          <em>Story</em>
+        </h1>
+        <p class="hero-sub">
+          Handcrafted coffee, freshly baked pastries, and warm Mindanao hospitality —
+          all under one roof. Your perfect escape from the everyday.
+        </p>
+        <div class="hero-btns">
+          <a href="#services" class="btn-primary">Explore Our Menu</a>
+          <a href="#products" class="btn-outline">Shop Products</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">200+</div>
+            <div class="stat-label">Happy Customers / day</div>
+          </div>
+          <div>
+            <div class="stat-num">35+</div>
+            <div class="stat-label">Menu Items</div>
+          </div>
+          <div>
+            <div class="stat-num">4.9★</div>
+            <div class="stat-label">Average Rating</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <span class="hero-cup">☕</span>
+          <div class="hero-card-title">Signature Brew</div>
+          <div class="hero-card-sub">Arabica · Cold Brew · Latte</div>
+          <span class="badge">Now Open 7AM – 10PM</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section id="about">
+    <p class="section-eyebrow reveal">Our Story</p>
+    <h2 class="section-title reveal">Crafted with Passion,<br>Served with Heart</h2>
+    <p class="section-sub reveal">
+      From a small corner in Bayugan to your favorite neighborhood café —
+      we've been brewing dreams since 2020.
+    </p>
+
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">☕</div>
+        <div class="about-badge-float">
+          <span class="big">5+</span>
+          <span class="small">Years Brewing</span>
+        </div>
+      </div>
+
+      <div class="about-text reveal">
+        <h3>More Than Just Coffee</h3>
+        <p>
+          BrewNest started as a student dream — a place where the community of Bayugan City
+          could gather, share stories, and enjoy world-class coffee made from locally-sourced
+          Mindanao beans. Every cup is roasted in-house and prepared with care.
+        </p>
+        <p>
+          We believe great coffee should be accessible to everyone — from students pulling
+          all-nighters to families celebrating weekends together.
+        </p>
+        <div class="about-values">
+          <div class="value-item">
+            <div class="value-icon">🌱</div>
+            <div class="value-title">Locally Sourced</div>
+            <div class="value-desc">Mindanao Arabica &amp; Robusta beans</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🔥</div>
+            <div class="value-title">In-House Roasting</div>
+            <div class="value-desc">Roasted fresh every morning</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">🤝</div>
+            <div class="value-title">Community First</div>
+            <div class="value-desc">Supporting local farmers &amp; bakers</div>
+          </div>
+          <div class="value-item">
+            <div class="value-icon">♻️</div>
+            <div class="value-title">Eco-Friendly</div>
+            <div class="value-desc">Biodegradable cups &amp; packaging</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       MENU / SERVICES SECTION
+       ============================================ -->
+  <section id="services">
+    <p class="section-eyebrow reveal">What We Serve</p>
+    <h2 class="section-title reveal">Our Menu</h2>
+    <p class="section-sub reveal">
+      Every item on our menu is crafted from scratch using quality ingredients.
+      From your morning espresso to your midnight snack.
+    </p>
+
+    <div class="menu-tabs">
+      <button class="tab-btn active" onclick="filterMenu('all', this)">All</button>
+      <button class="tab-btn" onclick="filterMenu('coffee', this)">Hot Coffee</button>
+      <button class="tab-btn" onclick="filterMenu('cold', this)">Cold Drinks</button>
+      <button class="tab-btn" onclick="filterMenu('food', this)">Food</button>
+      <button class="tab-btn" onclick="filterMenu('pastry', this)">Pastries</button>
+    </div>
+
+    <!-- Cards injected by main.js -->
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- ============================================
+       PRODUCTS SECTION (LAZADA STYLE)
+       ============================================ -->
+  <section id="products">
+    <div class="products-header reveal">
+      <h2>🛒 BrewNest Shop</h2>
+      <div class="filter-bar">
+        <button class="filter-chip active" onclick="filterProducts('all', this)">All</button>
+        <button class="filter-chip" onclick="filterProducts('beans', this)">Coffee Beans</button>
+        <button class="filter-chip" onclick="filterProducts('merch', this)">Merch</button>
+        <button class="filter-chip" onclick="filterProducts('kit', this)">Brew Kits</button>
+      </div>
+    </div>
+
+    <!-- Cards injected by main.js -->
+    <div class="products-grid reveal" id="products-grid"></div>
+  </section>
+
+  <!-- ============================================
+       CONTACT SECTION
+       ============================================ -->
+  <section id="contact">
+    <p class="section-eyebrow reveal">Get in Touch</p>
+    <h2 class="section-title reveal">Visit or Order</h2>
+    <p class="section-sub reveal">Drop by, call us, or send a message. We love hearing from our guests!</p>
+
+    <div class="contact-grid">
+      <!-- Contact Info -->
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-label">Location</div>
+            <div class="contact-value">Purok 5, San Isidro Street<br>Bayugan City, Agusan del Sur</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <div class="contact-label">Hours</div>
+            <div class="contact-value">Mon–Fri: 7:00 AM – 10:00 PM<br>Sat–Sun: 8:00 AM – 11:00 PM</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-label">Phone</div>
+            <div class="contact-value">+63 912 345 6789</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">Email</div>
+            <div class="contact-value">hello@brewnestcafe.ph</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📘</div>
+          <div>
+            <div class="contact-label">Follow Us</div>
+            <div class="contact-value">@BrewNestCafe on Facebook &amp; Instagram</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form reveal">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Juan" />
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="dela Cruz" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@email.com" />
+        </div>
+        <div class="form-group">
+          <label>Order Type</label>
+          <select>
+            <option value="">Select...</option>
+            <option>Dine In</option>
+            <option>Take Out</option>
+            <option>Delivery</option>
+            <option>Reservation</option>
+            <option>Bulk Order / Event</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message / Special Request</label>
+          <textarea placeholder="Tell us what you'd like to order or ask..."></textarea>
+        </div>
+        <button class="submit-btn" onclick="handleSubmit(event)">Send Message ☕</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        BrewNest Café
+        <span>Bayugan City, Agusan del Sur · Est. 2020</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Menu</a>
+        <a href="#products">Shop</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <p class="footer-bottom">
+      &copy; 2025 BrewNest Café. Built with ☕ by
+      <strong>BSIT 2nd Year Students</strong> — Bayugan City.
+    </p>
+  </footer>
+
+  <!-- ============================================
+       UTILITY ELEMENTS
+       ============================================ -->
+
+  <!-- Cart Toast Notification -->
+  <div id="cart-toast">🛒 Added to cart!</div>
+
+  <!-- Back to Top Button -->
+  <button id="back-top" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
+
+  <!-- JavaScript (loaded last for performance) -->
+  <script src="main.js"></script>
+
+</body>
+</html>
